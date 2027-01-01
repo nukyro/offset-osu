@@ -13,7 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="#quick-start"><b>Quick start</b></a> ·
+  <a href="https://github.com/nukyro/offset-osu/releases/latest/download/Offset-Windows.zip"><b>Download for Windows</b></a> ·
+  <a href="#quick-start">Quick start</a> ·
   <a href="#from-scores-to-practice">Practice</a> ·
   <a href="#how-the-numbers-work">Methodology</a> ·
   <a href="docs/development.md">Development</a>
@@ -24,6 +25,14 @@
 **offset!** is a self-hosted dashboard for **osu!standard, osu!taiko, osu!catch and osu!mania**. Look up a public profile by username, ID or profile URL. The same dashboard works in English and Russian on desktop and mobile.
 
 ## Quick start
+
+### Windows x64
+
+[Download Offset-Windows.zip](https://github.com/nukyro/offset-osu/releases/latest/download/Offset-Windows.zip), extract the entire folder and double-click **Start-Offset.cmd**. The launcher opens the dashboard in your browser. Keep the terminal open while using it. Node.js is included.
+
+The [release notes](https://github.com/nukyro/offset-osu/releases/latest) include the SHA-256 checksum. If you upgrade, stop the server and back up `offset.sqlite` first. It contains your local archive.
+
+### From source on macOS, Linux or Windows
 
 Install **Node.js 24** with npm. [Download the source](https://github.com/nukyro/offset-osu/archive/refs/heads/main.zip) and extract it, or clone the repository with Git.
 
@@ -143,6 +152,8 @@ npm run verify
 ```
 
 This type-checks the code, runs offline tests, builds the app and starts a temporary server to verify assets and API behavior. See the [developer guide](docs/development.md) for the source layout, local storage, Windows builds and the optional Worker adapter.
+
+[Report a bug or suggest a feature](https://github.com/nukyro/offset-osu/issues/new/choose). Include the ruleset and the steps you took. Please keep databases and private exports out of public issues.
 
 ### Ideas for future releases
 
