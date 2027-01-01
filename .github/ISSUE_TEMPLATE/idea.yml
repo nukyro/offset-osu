@@ -1,0 +1,19 @@
+name: Suggest a feature
+description: Describe a question about your scores or practice that offset! could help answer.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      placeholder: I want to decide which of my near-FCs is worth retrying first.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: How would you use it?
+      description: A concrete example with a ruleset, screen or metric helps.
+      placeholder: In osu!taiko, sort one-miss plays by the weighted PP gain of an FC.
+    validations:
+      required: true

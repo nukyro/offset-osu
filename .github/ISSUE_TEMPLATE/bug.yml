@@ -1,0 +1,31 @@
+name: Report a bug
+description: Help reproduce a broken view, incorrect result or translation error.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Please leave out databases, full profile exports, credentials and private links.
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: Include the ruleset, dashboard tab and any filters. A public beatmap ID can help with a calculation error.
+      placeholder: |
+        1. Open an osu!standard profile in English.
+        2. Go to Scores and select Calculate PP.
+        3. Change the miss count.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+      description: For discrepancies, include the numbers you compared and the snapshot date if available.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Windows 11, Firefox, English, local Node.js 24
