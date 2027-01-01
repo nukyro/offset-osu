@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 44" fill="#fff">
+<g transform="translate(24 22) skewX(-12) translate(-24 -22)">
+<path fill-rule="evenodd" d="M24 2a20 20 0 1 1 0 40 20 20 0 1 1 0-40Zm0 7a13 13 0 1 0 0 26 13 13 0 1 0 0-26Z"/>
+<path d="M.5 35 34 14l-13 14Z" stroke="#080809" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+<path d="m47.5 9-33.5 21 13-14Z" stroke="#080809" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+<path d="M.5 35 34 14l-13 14Z"/>
+</g>
+</svg>
