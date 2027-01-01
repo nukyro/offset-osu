@@ -1,0 +1,1782 @@
+@media (min-width: 1120px) and (max-height: 830px) {
+  .header-body {
+    height: 62px;
+  }
+  .body-frame {
+    padding-top: 20px;
+  }
+  .hero {
+    height: 166px;
+  }
+  .identity .avatar {
+    width: 103px;
+    height: 103px;
+  }
+  .username h1 {
+    font-size: 2.4rem;
+  }
+  .numbers {
+    padding: 18px 0;
+  }
+  .profile-nav {
+    min-height: 56px;
+    margin-bottom: 16px;
+  }
+  .subtabs {
+    height: 56px;
+  }
+  .skill-panel,
+  .trend-panel {
+    height: 287px;
+    padding-top: 15px;
+  }
+  .skills-body {
+    margin-top: 3px;
+  }
+  .radar-plot {
+    width: min(100%, 211px);
+  }
+  .skill-line {
+    min-height: 32px;
+    padding-block: 6px;
+  }
+  .trend-top {
+    margin: 5px 0 17px;
+  }
+}
+@media (max-width: 1230px) {
+  :root {
+    --pad: 20px;
+    --gap: 16px;
+  }
+  .frame {
+    width: 93%;
+  }
+  .header-body {
+    gap: 16px;
+  }
+  .main-nav {
+    gap: 21px;
+  }
+  .shortcuts {
+    padding-left: 10px;
+    margin-left: 0;
+  }
+  .hero {
+    padding: 0 27px;
+  }
+  .hero-stat {
+    padding-left: 2vw;
+  }
+  .subtabs {
+    gap: 2vw;
+  }
+  .subtabs button {
+    font-size: 0.867rem;
+    gap: 6px;
+  }
+  .skill-line {
+    gap: 8px;
+    grid-template-columns: 18px minmax(94px, 1.22fr) minmax(37px, 1fr) 23px;
+  }
+  .skills-body {
+    gap: 13px;
+    grid-template-columns: 44% 1fr;
+  }
+  .mod-content {
+    gap: 18px;
+  }
+  .compact.play-row {
+    gap: 10px;
+  }
+}
+@media (max-width: 1080px) {
+  .brand b {
+    font-size: 1.32rem;
+  }
+  .brand img {
+    width: 30px;
+  }
+  .brand {
+    gap: 6px;
+  }
+  .home {
+    margin-right: 5px;
+  }
+  .main-nav button {
+    font-size: 0.86rem;
+    gap: 6px;
+  }
+  .header-body {
+    height: 65px;
+    gap: 20px;
+  }
+  .player-search {
+    max-width: 285px;
+  }
+  .main-nav {
+    gap: 19px;
+  }
+  .hero {
+    height: 174px;
+  }
+  .hero-stat {
+    padding-left: 1.7vw;
+  }
+  .hero-stat > span {
+    font-size: 0.8rem;
+    gap: 5px;
+  }
+  .hero-stat > span svg {
+    width: 15px;
+  }
+  .numbers {
+    padding: 20px 0;
+  }
+  .hero-stat > strong {
+    font-size: 1.4rem;
+  }
+  .body-frame {
+    padding-top: 21px;
+  }
+  .identity .avatar {
+    width: 100px;
+    height: 100px;
+  }
+  .username h1 {
+    font-size: 2.3rem;
+  }
+  .subtabs {
+    gap: 21px;
+  }
+  .subtabs button {
+    font-size: 0.865rem;
+  }
+  .subtabs button svg {
+    display: none;
+  }
+  .profile-nav {
+    min-height: 58px;
+    margin-bottom: 17px;
+  }
+  .subtabs {
+    height: 58px;
+  }
+  .skill-panel,
+  .trend-panel {
+    height: 292px;
+    padding-top: 15px;
+  }
+  .skill-line {
+    gap: 7px;
+    grid-template-columns: 15px 96px minmax(31px, 1fr) 23px;
+    font-size: 0.83rem;
+    min-height: 33px;
+  }
+  .skills-body {
+    grid-template-columns: 43% 1fr;
+    gap: 10px;
+  }
+  .skill-line svg,
+  .radar-mark svg {
+    width: 15px;
+    height: 15px;
+  }
+  .skill-line strong {
+    font-size: 0.86rem;
+  }
+  h2 {
+    font-size: 1.075rem;
+    gap: 8px;
+  }
+  .trend-panel .switch button {
+    padding-inline: 8px;
+  }
+  .trend-top strong {
+    font-size: 1.64rem;
+  }
+  .trend-top {
+    margin: 10px 0 19px;
+  }
+  .trend-panel .switch {
+    flex-shrink: 0;
+  }
+  .section-head > .text-btn {
+    font-size: 0.81rem;
+  }
+  .summary-grid {
+    grid-template-columns: 1.6fr 1fr;
+  }
+  .compact.play-row {
+    gap: 8px;
+  }
+  .compact .place {
+    display: none;
+  }
+  .compact .cover {
+    width: 59px;
+    height: 41px;
+  }
+  .highlights .section-head {
+    gap: 14px;
+  }
+  .compact .mods {
+    gap: 2px;
+  }
+  .compact .mods > span {
+    padding: 3px 4px;
+    min-width: 25px;
+  }
+  .compact .result-pp {
+    min-width: 62px;
+    font-size: 0.92rem;
+  }
+  .compact .grade {
+    min-width: 25px;
+  }
+  .mod-legend {
+    gap: 12px;
+  }
+  .mod-legend > div {
+    font-size: 0.8rem;
+    gap: 6px;
+  }
+  .trophies {
+    gap: 8px;
+  }
+  .trophies img {
+    width: 56px;
+  }
+  .extra-quick .quick-values {
+    gap: 10px;
+  }
+  .extra-quick .quick-values > span {
+    font-size: 0.75rem;
+  }
+  footer.frame {
+    gap: 16px;
+    font-size: 0.79rem;
+  }
+}
+@media (max-width: 940px) {
+  .header-body {
+    gap: 14px;
+  }
+  .main-nav {
+    gap: 15px;
+  }
+  .main-nav button svg {
+    display: none;
+  }
+  .subtabs {
+    overflow: auto;
+    scrollbar-width: none;
+    gap: 21px;
+  }
+  .subtabs [aria-current='page']::after {
+    bottom: 0;
+  }
+  .profile-nav {
+    gap: 14px;
+  }
+  .mode-select {
+    font-size: 0.83rem;
+    padding: 0 10px;
+  }
+  .hero-stat > span svg {
+    display: none;
+  }
+  .hero-stat > span {
+    font-size: 0.8rem;
+  }
+  .hero-stat > strong {
+    font-size: 1.33rem;
+  }
+  .skills-body {
+    grid-template-columns: 42% 1fr;
+    margin-left: -9px;
+    gap: 8px;
+  }
+  .skill-line > svg {
+    display: none;
+  }
+  .skill-line {
+    grid-template-columns: 94px minmax(23px, 1fr) 22px;
+    gap: 6px;
+  }
+  .chart-select h2 svg:first-child {
+    display: none;
+  }
+  .section-head .switch button {
+    padding-inline: 7px;
+  }
+  .trend-panel .switch button {
+    font-size: 0.77rem;
+  }
+  .section-head h2 {
+    font-size: 1.02rem;
+  }
+  .trend-panel,
+  .skill-panel {
+    height: 275px;
+  }
+  .mod-content {
+    grid-template-columns: 1fr 0.95fr;
+    gap: 13px;
+    padding: 42px 0 33px;
+  }
+  .donut strong {
+    font-size: 1.35rem;
+  }
+  .donut > span {
+    font-size: 0.75rem;
+  }
+  .summary-grid {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  }
+  .highlights .compact .accuracy,
+  .highlights .all-plays {
+    display: none;
+  }
+  .song strong {
+    font-size: 0.875rem;
+  }
+  .hero {
+    height: 163px;
+    padding: 0 22px;
+  }
+  .level-line {
+    width: 100px;
+  }
+  .identity {
+    gap: 19px;
+  }
+  .profile-actions {
+    margin-right: -4px;
+    padding-bottom: 17px;
+  }
+  .profile-actions .btn span {
+    display: none;
+  }
+  .profile-actions .btn {
+    width: 37px;
+    padding: 0;
+  }
+  .user-meta {
+    font-size: 0.836rem;
+    gap: 9px;
+  }
+  .username h1 {
+    font-size: 2.12rem;
+  }
+  .identity .avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 17px;
+  }
+  .extra-quick .quick-values strong {
+    font-size: 1.05rem;
+  }
+}
+@media (max-width: 820px) {
+  :root {
+    --pad: 18px;
+    --gap: 14px;
+    --rad: 15px;
+  }
+  .header-body {
+    gap: 12px;
+  }
+  .main-nav {
+    gap: 13px;
+  }
+  .main-nav button {
+    font-size: 0.815rem;
+  }
+  .shortcuts {
+    padding: 0;
+    gap: 0;
+  }
+  .shortcuts::before {
+    display: none;
+  }
+  .shortcuts .icon {
+    width: 34px;
+  }
+  .frame {
+    width: 94%;
+  }
+  .body-frame {
+    padding-top: 18px;
+  }
+  .chart-grid,
+  .compare-grid {
+    grid-template-columns: 1fr;
+  }
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+  .trend-panel,
+  .skill-panel {
+    height: 292px;
+  }
+  .skills-body {
+    grid-template-columns: 43% 1fr;
+    gap: 22px;
+    margin: 0 2px -11px 0;
+  }
+  .radar-plot {
+    width: min(100%, 220px);
+  }
+  .skill-line {
+    grid-template-columns: 18px 1.2fr 1fr 24px;
+    gap: 10px;
+    font-size: 0.89rem;
+  }
+  .skill-line > svg,
+  .chart-select h2 svg:first-child {
+    display: block;
+  }
+  .skill-line svg,
+  .radar-mark svg {
+    width: 17px;
+    height: 17px;
+  }
+  .section-head h2 {
+    font-size: 1.12rem;
+  }
+  .section-head .switch button {
+    padding-inline: 11px;
+  }
+  .highlights .compact .accuracy,
+  .highlights .all-plays,
+  .compact .place {
+    display: inline-block;
+  }
+  .compact.play-row {
+    gap: 13px;
+  }
+  .compact .cover {
+    width: 65px;
+  }
+  .mod-content {
+    grid-template-columns: 1fr 1.25fr;
+    gap: 30px;
+    padding: 17px 0 21px;
+  }
+  .mod-legend {
+    gap: 10px;
+  }
+  .mod-legend > div {
+    font-size: 0.88rem;
+  }
+  .donut {
+    width: min(100%, 157px);
+  }
+  .donut strong {
+    font-size: 1.62rem;
+  }
+  .mod-note {
+    padding: 13px 0 4px;
+  }
+  .trophies {
+    padding-top: 16px;
+  }
+  .trophies img {
+    width: 61px;
+  }
+  footer.frame {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 12px;
+  }
+  footer > div {
+    width: 100%;
+  }
+  .extra-quick .quick-values strong {
+    font-size: 1.27rem;
+  }
+  .extra-quick .quick-values > span {
+    font-size: 0.84rem;
+  }
+  .hero-stat > strong {
+    font-size: 1.17rem;
+  }
+  .hero-stat > span {
+    font-size: 0.765rem;
+  }
+  .level {
+    margin-top: 11px;
+  }
+}
+@media (max-width: 730px) {
+  .header-body {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 0 18px;
+    grid-template-rows: 60px 39px;
+    height: 99px;
+  }
+  .home {
+    margin: 0;
+  }
+  .header-body > .player-search {
+    width: 100%;
+    max-width: none;
+    grid-area: 1/2/2/3;
+    height: 38px;
+  }
+  .shortcuts {
+    grid-area: 1/3/2/4;
+    gap: 5px;
+  }
+  .main-nav {
+    grid-area: 2/1/3/-1;
+    justify-content: flex-start;
+    gap: 30px;
+  }
+  .main-nav button {
+    font-size: 0.86rem;
+    gap: 7px;
+  }
+  .main-nav button svg {
+    display: block;
+    width: 16px;
+  }
+  .frame {
+    width: calc(100% - 34px);
+  }
+  .body-frame {
+    padding-top: 16px;
+  }
+  .header-body > .player-search .matches {
+    width: 100%;
+    min-width: 0;
+    right: 0;
+  }
+  .numbers {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 16px 0;
+    row-gap: 18px;
+  }
+  .hero-stat {
+    padding-left: clamp(12px, 3.35vw, 24px);
+    gap: 5px;
+  }
+  .hero-stat > span {
+    font-size: 0.81rem;
+    white-space: nowrap;
+    gap: 6px;
+  }
+  .hero-stat > span svg {
+    display: block;
+  }
+  .hero-stat > strong {
+    font-size: 1.36rem;
+  }
+  .hero-stat:nth-child(4)::before {
+    display: none;
+  }
+  .hero {
+    height: 154px;
+    padding: 0 19px;
+  }
+  .profile-actions {
+    gap: 6px;
+    margin-right: -5px;
+    padding-bottom: 13px;
+  }
+  .identity {
+    max-width: 78%;
+    padding: 0;
+    gap: 16px;
+  }
+  .identity .avatar {
+    width: 83px;
+    height: 83px;
+    border-radius: 15px;
+  }
+  .username h1 {
+    font-size: 2.07rem;
+  }
+  .username h1.long-name {
+    font-size: 1.72rem;
+  }
+  .profile-nav {
+    min-height: 54px;
+    margin-bottom: 14px;
+    gap: 11px;
+  }
+  .subtabs {
+    height: 54px;
+    gap: 22px;
+    mask-image: linear-gradient(90deg, #000 0%, #000 94%, transparent);
+  }
+  .subtabs button {
+    font-size: 0.84rem;
+  }
+  .subtabs button:last-child {
+    margin-right: 23px;
+  }
+  .mode-select {
+    font-size: 0.78rem;
+  }
+  .skill-line {
+    grid-template-columns: 17px minmax(93px, 1.16fr) 1fr 20px;
+    gap: 8px;
+    font-size: 0.84rem;
+  }
+  .skills-body {
+    gap: 15px;
+  }
+  .compact.play-row,
+  .play-row {
+    gap: 10px;
+  }
+  .play-row .combo,
+  .highlights .compact .place {
+    display: none;
+  }
+  .highlights .compact .accuracy {
+    display: block;
+  }
+  .highlights .section-head {
+    gap: 10px;
+  }
+  .highlights .all-plays {
+    display: none;
+  }
+  .result-pp,
+  .compact .result-pp {
+    min-width: 65px;
+    font-size: 0.92rem;
+  }
+}
+@media (max-width: 540px) {
+  :root {
+    --pad: 15px;
+    --gap: 12px;
+    --rad: 14px;
+  }
+  html {
+    scrollbar-gutter: auto;
+  }
+  .frame {
+    width: calc(100% - 26px);
+  }
+  .header-body {
+    grid-template-rows: 56px 40px;
+    gap: 0 11px;
+    height: 96px;
+  }
+  .brand {
+    gap: 5px;
+  }
+  .brand img {
+    width: 25px;
+    height: 27px;
+  }
+  .brand b {
+    font-size: 1.1rem;
+  }
+  .main-nav {
+    gap: 12px;
+    justify-content: space-between;
+  }
+  .main-nav button {
+    font-size: 0.823rem;
+    gap: 6px;
+    padding: 0 4px;
+  }
+  .player-search {
+    padding-right: 5px;
+  }
+  .player-search input {
+    font-size: 0.84rem;
+  }
+  .header-body > .player-search {
+    position: static;
+    height: 36px;
+  }
+  .header-body > .player-search .matches {
+    position: absolute;
+    top: 52px;
+    left: 13px;
+    right: 13px;
+    width: auto;
+  }
+  .player-search kbd {
+    display: none;
+  }
+  .shortcuts {
+    gap: 1px;
+    margin-right: -5px;
+  }
+  .shortcuts .icon {
+    width: 32px;
+    height: 35px;
+  }
+  .shortcuts .icon svg {
+    width: 18px;
+  }
+  .search-submit {
+    width: 33px;
+  }
+  .search-submit svg {
+    width: 16px;
+  }
+  .body-frame {
+    padding-top: 12px;
+  }
+  .hero {
+    padding: 0 15px;
+    height: 161px;
+    align-items: flex-end;
+  }
+  .identity {
+    padding-bottom: 14px;
+    max-width: 90%;
+    gap: 14px;
+  }
+  .identity .avatar {
+    width: 71px;
+    height: 71px;
+    border-radius: 14px;
+    box-shadow:
+      0 0 0 2px #ffffff44,
+      0 4px 12px #0009;
+  }
+  .avatar > i {
+    border-width: 2px;
+  }
+  .username {
+    gap: 6px;
+  }
+  .username h1 {
+    font-size: 1.86rem;
+  }
+  .username h1.long-name {
+    font-size: 1.33rem;
+  }
+  .official {
+    margin-top: 2px;
+  }
+  .official svg {
+    width: 15px;
+    height: 15px;
+  }
+  .user-meta {
+    font-size: 0.763rem;
+    gap: 8px;
+    margin-top: 6px;
+  }
+  .country {
+    gap: 6px;
+  }
+  .country img {
+    width: 19px;
+    height: 14px;
+  }
+  .level {
+    font-size: 0.75rem;
+    gap: 7px;
+    margin-top: 9px;
+  }
+  .level-line {
+    width: 78px;
+    height: 4px;
+  }
+  .profile-actions {
+    position: absolute;
+    bottom: 13px;
+    right: 12px;
+    margin: 0;
+    padding: 0;
+    gap: 5px;
+  }
+  .profile-actions .icon,
+  .profile-actions .btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+  }
+  .profile-actions svg {
+    width: 16px;
+    height: 16px;
+  }
+  .numbers {
+    padding: 14px 0 16px;
+    row-gap: 16px;
+  }
+  .hero-stat {
+    padding-left: 3.6vw;
+    gap: 5px;
+  }
+  .hero-stat > span {
+    font-size: 0.761rem;
+  }
+  .hero-stat > span svg {
+    display: none;
+  }
+  .hero-stat > strong {
+    font-size: clamp(1.05rem, 4.85vw, 1.36rem);
+    letter-spacing: -0.04em;
+  }
+  .profile-nav {
+    min-height: 51px;
+    margin-bottom: 12px;
+  }
+  .subtabs {
+    height: 51px;
+    gap: 19px;
+  }
+  .mode-select {
+    padding: 0 7px;
+    height: 31px;
+    gap: 2px;
+  }
+  .mode-select > span {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    overflow: hidden;
+  }
+  .mode-select svg:first-child {
+    width: 17px;
+  }
+  .skill-panel {
+    height: 263px;
+    padding-top: 11px;
+  }
+  .skills-body {
+    grid-template-columns: 44% 1fr;
+    gap: 13px;
+    margin-left: -4px;
+    margin-right: 0;
+  }
+  .section-head h2 {
+    font-size: 1.01rem;
+    gap: 7px;
+  }
+  .section-head h2 > svg {
+    width: 17px;
+    height: 17px;
+  }
+  .section-head > .text-btn {
+    font-size: 0.779rem;
+  }
+  .skill-line {
+    display: grid;
+    position: relative;
+    grid-template-columns: 1fr 20px;
+    gap: 0;
+    align-content: center;
+    padding: 4px 5px 6px;
+    margin-inline: -5px;
+    width: calc(100% + 10px);
+    min-height: 31px;
+    font-size: 0.788rem;
+  }
+  .skill-line > svg {
+    display: none;
+  }
+  .skill-line strong {
+    font-size: 0.8rem;
+  }
+  .skill-line .bar {
+    position: absolute;
+    inset: auto 5px 2px;
+    height: 3px;
+    width: auto;
+  }
+  .radar-plot {
+    width: min(100%, 180px);
+  }
+  .radar-mark svg {
+    width: 14px;
+    height: 14px;
+  }
+  .trend-panel {
+    padding-top: 12px;
+    height: 267px;
+  }
+  .trend-top strong {
+    font-size: 1.58rem;
+  }
+  .trend-panel .section-head {
+    gap: 3px;
+  }
+  .chart-select h2 svg:first-child {
+    display: none;
+  }
+  .section-head .switch button {
+    font-size: 0.755rem;
+    padding-inline: 7px;
+  }
+  .delta {
+    font-size: 0.75rem;
+  }
+  .trend-top {
+    margin-top: 9px;
+  }
+  .plot {
+    font-size: 0.75rem;
+    margin-right: 6px;
+  }
+  .x-labels {
+    inset: auto -4px -26px -4px;
+  }
+  .highlights .section-head {
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .highlights .section-head > .text-btn {
+    font-size: 0.78rem;
+  }
+  .compact.play-row,
+  .play-row {
+    display: grid;
+    grid-template-columns: 53px minmax(0, 1fr) auto auto;
+    grid-template-rows: auto auto;
+    gap: 4px 8px;
+    align-items: center;
+  }
+  .compact .cover,
+  .play-row .cover {
+    width: 53px;
+    height: 45px;
+    grid-row: 1/3;
+    grid-column: 1;
+  }
+  .song strong {
+    font-size: 0.88rem;
+  }
+  .song > span {
+    font-size: 0.756rem;
+  }
+  .compact .song,
+  .play-row .song {
+    grid-column: 2/3;
+    grid-row: 1/3;
+  }
+  .compact .result-pp,
+  .play-row .result-pp {
+    grid-column: 4/5;
+    grid-row: 1;
+    min-width: 55px;
+    font-size: 0.866rem;
+  }
+  .compact .accuracy,
+  .play-row .accuracy {
+    grid-column: 4/5;
+    grid-row: 2;
+    min-width: 54px;
+    font-size: 0.763rem;
+  }
+  .compact .grade,
+  .play-row .grade {
+    grid-column: 3/4;
+    grid-row: 1;
+    font-size: 0.95rem;
+    line-height: 1;
+  }
+  .compact .mods,
+  .play-row .mods {
+    grid-column: 3/4;
+    grid-row: 2;
+    gap: 2px;
+    max-width: 76px;
+    justify-content: center;
+  }
+  .play-row .mods > span,
+  .compact .mods > span {
+    font-size: 0.735rem;
+    min-width: 0;
+    border: 0;
+    border-radius: 3px;
+    background: transparent;
+    padding: 0 1px;
+    letter-spacing: -0.03em;
+    color: #bfbfc7;
+  }
+  .play-row .place {
+    display: none;
+  }
+  .mod-content {
+    gap: 24px;
+  }
+  .trophies {
+    gap: 5px;
+  }
+  .extra-quick .quick-values > span {
+    font-size: 0.75rem;
+  }
+  footer.frame {
+    gap: 14px;
+    font-size: 0.775rem;
+    margin-top: 20px;
+  }
+  footer > div {
+    width: auto;
+  }
+}
+@media (max-width: 400px) {
+  .profile-actions .hero-share {
+    display: none;
+  }
+  .identity .avatar {
+    width: 65px;
+    height: 65px;
+  }
+  .hero {
+    height: 149px;
+  }
+  .hero-stat {
+    padding-left: 3vw;
+  }
+  .brand img {
+    width: 23px;
+    height: 24px;
+  }
+  .brand b {
+    font-size: 1rem;
+  }
+  .header-body {
+    gap: 0 6px;
+  }
+  .shortcuts .icon {
+    width: 30px;
+  }
+  .header-body > .player-search {
+    padding-right: 3px;
+  }
+  .highlights .section-head h2 svg {
+    display: none;
+  }
+  .highlights .section-head {
+    gap: 6px;
+  }
+  .section-head .switch button {
+    padding-inline: 6px;
+  }
+  .player-search input {
+    font-size: 0.795rem;
+  }
+  .hero-stat > span {
+    letter-spacing: -0.028em;
+  }
+  .skill-panel {
+    height: 250px;
+  }
+  .radar-mark svg {
+    width: 13px;
+    height: 13px;
+  }
+  .skills-body {
+    gap: 12px;
+  }
+  .skill-line {
+    font-size: 0.757rem;
+  }
+  .user-meta {
+    gap: 5px;
+  }
+  .username h1 {
+    font-size: 1.64rem;
+  }
+}
+@media (max-width: 355px) {
+  :root {
+    --pad: 12px;
+  }
+  .brand img {
+    display: none;
+  }
+  .main-nav button svg {
+    display: none;
+  }
+  .hero-stat {
+    padding-left: 2.3vw;
+  }
+  .hero-stat > span {
+    font-size: 0.735rem;
+  }
+  .hero {
+    padding-left: 11px;
+  }
+  .user-meta > i,
+  .user-meta > span:last-child:not(.country) {
+    display: none;
+  }
+  .identity {
+    gap: 10px;
+  }
+  .identity .avatar {
+    width: 58px;
+    height: 58px;
+  }
+  .level-line {
+    width: 51px;
+  }
+  .trend-panel .section-head {
+    flex-wrap: wrap;
+    gap: 3px;
+  }
+  .trend-panel {
+    height: 295px;
+  }
+  .section-head > .switch {
+    margin-left: 0;
+  }
+  .highlights .section-head .text-btn {
+    margin-left: auto;
+  }
+  .highlights .section-head > .switch {
+    order: 1;
+    width: 100%;
+  }
+  .highlights .section-head > .switch button {
+    flex: 1;
+  }
+}
+@media (min-width: 401px) {
+  .menu button.phone-share {
+    display: none;
+  }
+}
+@media (max-width: 1080px) {
+  .detailed .section-head > h2 {
+    font-size: 1.12rem;
+  }
+  .deep {
+    gap: 11px;
+  }
+  .deep p {
+    font-size: 0.885rem;
+  }
+  .map-info {
+    gap: 13px;
+  }
+  .rank-row {
+    grid-template-columns: 58px 1.75fr 0.9fr 0.83fr 1.35fr 0.75fr;
+  }
+  .rank-row,
+  .mod-table > div {
+    gap: 12px;
+    font-size: 0.855rem;
+  }
+  .row-labels,
+  .mod-table > .row-labels {
+    font-size: 0.8rem;
+  }
+}
+@media (max-width: 920px) {
+  .detailed .section-head > .switch {
+    margin-left: auto;
+  }
+  .match-head {
+    gap: 4px;
+  }
+  .skill-table button {
+    gap: 10px;
+    grid-template-columns: 20px 110px 1fr 62px 31px 14px;
+  }
+  .mod-table > div,
+  .skill-table button {
+    font-size: 0.85rem;
+  }
+  .rank-row {
+    grid-template-columns: 50px 1.65fr 1fr 1.35fr 0.77fr;
+  }
+  .rank-row > *:nth-child(4) {
+    display: none;
+  }
+  .map-info > .map-duration {
+    display: none;
+  }
+  .chart-grid > .deep:has(.muted) {
+    height: auto;
+  }
+  .chart-grid:has(.deep) > .skill-panel {
+    height: auto;
+    min-height: 285px;
+  }
+  .deep .actions .btn {
+    font-size: 0.813rem;
+    padding: 0 10px;
+  }
+}
+@media (max-width: 730px) {
+  .detailed .section-head {
+    gap: 9px;
+  }
+  .detailed > .switch {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  .detailed > .switch button {
+    flex-shrink: 0;
+    flex-grow: 1;
+  }
+  .full-page {
+    padding-top: 0;
+    gap: 14px;
+  }
+  .page-head h1 {
+    font-size: 1.62rem;
+  }
+  .filters {
+    gap: 8px;
+  }
+  .filters .grow {
+    flex-basis: 100%;
+    order: -1;
+  }
+  .filters .field:not(.grow) {
+    flex-grow: 1;
+    max-width: 100%;
+  }
+  .full-page .filters > .field:has(select) {
+    max-width: 45%;
+    flex: 1;
+  }
+  .ranking-table {
+    padding: 6px 13px;
+  }
+  .rank-row {
+    grid-template-columns: 46px minmax(0, 2fr) 1fr 0.8fr;
+    gap: 9px;
+  }
+  .ranking-table:not(.by-score) .rank-row > *:nth-child(5),
+  .ranking-table.by-score .rank-row > *:nth-child(3) {
+    display: none;
+  }
+  .ranking-table.by-score .rank-row {
+    grid-template-columns: 40px minmax(0, 2fr) 1.3fr 0.8fr;
+  }
+  .rank-row .player-cell {
+    gap: 7px;
+  }
+  .rank-row .avatar {
+    width: 30px;
+    height: 30px;
+  }
+  .rank-row .country img {
+    width: 18px;
+    height: 13px;
+  }
+  .match-head {
+    grid-template-columns: 1fr auto 1fr;
+    gap: 10px;
+  }
+  .compare-id {
+    gap: 10px;
+  }
+  .compare-id strong {
+    font-size: 1.05rem;
+  }
+  .compare-id > .avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 9px;
+  }
+  .match-head .matches {
+    min-width: min(310px, 85vw);
+  }
+  .opponent {
+    gap: 6px;
+  }
+  .opponent > .icon {
+    width: 30px;
+  }
+  .quick-players button {
+    flex: 1 1 180px;
+    gap: 10px;
+  }
+  .favorite-player .player-cell .country {
+    font-size: 0;
+    gap: 0;
+  }
+  .map-row {
+    gap: 8px;
+  }
+  .map-info {
+    gap: 10px;
+  }
+  .map-info > .map-mode,
+  .map-info > .map-bpm {
+    display: none;
+  }
+  .map-info > .cover {
+    width: 60px;
+    height: 45px;
+  }
+  .map-info > .sr {
+    min-width: 50px;
+  }
+  .map-info > strong {
+    min-width: 61px;
+  }
+  .modal .compact .place {
+    display: none;
+  }
+  .detailed .quick-values {
+    justify-content: space-evenly;
+    gap: 20px 13px;
+  }
+  .skill-table button {
+    grid-template-columns: 20px minmax(0, 1fr) auto 34px 15px;
+    gap: 5px 10px;
+    padding: 14px 0;
+  }
+  .skill-table button span:nth-child(3) {
+    grid-column: 2/-1;
+    grid-row: 2;
+  }
+  .trend-panel.wide {
+    height: 370px;
+  }
+  .chart-note {
+    font-size: 0.8rem;
+  }
+  .key-values > div {
+    font-size: 0.873rem;
+  }
+  .medal-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+  .deep .actions .btn {
+    padding: 0 14px;
+  }
+  .histogram.months {
+    height: 150px;
+    gap: 1px;
+  }
+  .form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .practice-note p,
+  .skill-description p,
+  .prose p,
+  .prose li,
+  .medal-detail p {
+    font-size: 0.895rem;
+  }
+}
+@media (max-width: 540px) {
+  .detailed .section-head > h2 {
+    font-size: 1.04rem;
+  }
+  .detailed .section-head > .switch {
+    margin-left: 0;
+  }
+  .detailed .section-head.wrap {
+    justify-content: space-between;
+  }
+  .field,
+  .btn {
+    font-size: 0.82rem;
+  }
+  .field {
+    padding-inline: 10px;
+  }
+  .field select {
+    padding-right: 27px;
+  }
+  .filters .field {
+    justify-content: space-between;
+  }
+  .filters .field > select {
+    width: 100%;
+  }
+  .filters > .btn {
+    flex-grow: 1;
+  }
+  .footnote {
+    font-size: 0.795rem;
+  }
+  .modal {
+    width: calc(100vw - 16px);
+    max-height: 94dvh;
+    border-radius: 15px;
+  }
+  .dialog-content {
+    padding: 0 15px 19px;
+  }
+  .dialog-title {
+    padding: 9px 0;
+  }
+  .dialog-title h2 {
+    font-size: 1.15rem;
+  }
+  .modal .dialog-title .icon {
+    margin-right: 0;
+  }
+  .prose,
+  .skill-detail,
+  .play-detail,
+  .map-chart,
+  .calc {
+    gap: 12px;
+  }
+  .skill-description {
+    display: grid;
+    gap: 8px;
+    padding: 10px 0 4px;
+  }
+  .skill-focus strong {
+    font-size: 1.54rem;
+  }
+  .practice-note {
+    padding: 14px;
+  }
+  .score-summary {
+    padding: 10px;
+    gap: 7px;
+    font-size: 0.82rem;
+  }
+  .score-summary strong,
+  .score-summary .grade {
+    font-size: 1rem;
+  }
+  .score-summary strong {
+    margin-right: 0;
+  }
+  .map-meta {
+    font-size: 0.8rem;
+    gap: 7px;
+  }
+  .map-meta .mods {
+    margin: 0;
+  }
+  .map-meta .icon,
+  .map-row .icon {
+    width: 32px;
+    height: 32px;
+  }
+  .play-detail .actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+  .play-detail .actions > :nth-child(3) {
+    grid-column: 1/-1;
+  }
+  .play-detail .actions .btn {
+    padding-inline: 6px;
+  }
+  .hit-counts {
+    gap: 6px;
+  }
+  .hit-counts strong {
+    font-size: 0.935rem;
+  }
+  .hit-counts > span {
+    font-size: 0.76rem;
+  }
+  .play-detail .key-values > div {
+    font-size: 0.8rem;
+  }
+  .key-values dd {
+    max-width: 55%;
+  }
+  .play-detail .map-heading h2 {
+    font-size: 1.2rem;
+  }
+  .attributes {
+    gap: 7px 12px;
+  }
+  .quick-values {
+    gap: 12px;
+  }
+  .quick-values > span {
+    font-size: 0.75rem;
+  }
+  .quick-values strong {
+    font-size: 1rem;
+  }
+  .map-info {
+    display: grid;
+    grid-template-columns: 49px minmax(0, 1fr) auto;
+    gap: 3px 8px;
+    font-size: 0.8rem;
+  }
+  .map-info > .cover {
+    grid-column: 1;
+    grid-row: 1/3;
+    width: 49px;
+    height: 43px;
+  }
+  .map-info > .song {
+    grid-column: 2;
+    grid-row: 1/3;
+  }
+  .map-info > .sr {
+    grid-column: 3;
+    grid-row: 1;
+    min-width: auto;
+    font-size: 0.78rem;
+  }
+  .map-info > strong {
+    grid-column: 3;
+    grid-row: 2;
+    min-width: 0;
+  }
+  .map-info > .mods {
+    display: none;
+  }
+  .map-row {
+    padding: 11px 0;
+  }
+  .chart-bar-head .switch button {
+    font-size: 0.78rem;
+    padding-inline: 8px;
+  }
+  .trend-top strong.long-stat {
+    font-size: 1.08rem;
+  }
+  .trend-top {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .trend-panel.wide {
+    height: 371px;
+  }
+  .mod-table > div {
+    font-size: 0.784rem;
+    padding-inline: 0;
+    gap: 6px;
+    grid-template-columns: 1fr 0.48fr 1fr 1fr;
+  }
+  .skill-table button {
+    grid-template-columns: 19px minmax(0, 1fr) auto 24px 15px;
+    padding: 13px 0;
+  }
+  .skill-table button span {
+    font-size: 0.8rem;
+  }
+  .skill-table b {
+    font-size: 0.93rem;
+  }
+  .medal-grid {
+    gap: 5px;
+  }
+  .medal-grid button {
+    padding-block: 12px;
+  }
+  .page-head {
+    gap: 8px;
+  }
+  .page-head h1 {
+    font-size: 1.39rem;
+  }
+  .ranking-table {
+    padding: 6px 10px;
+  }
+  .rank-row,
+  .ranking-table.by-score .rank-row {
+    grid-template-columns: 35px minmax(0, 1fr) auto;
+    gap: 7px;
+    padding: 10px 0;
+  }
+  .rank-row {
+    font-size: 0.8rem;
+  }
+  .ranking-table.by-score .rank-row > *:nth-child(6),
+  .ranking-table:not(.by-score) .rank-row > *:nth-child(3) {
+    display: none;
+  }
+  .rank-row .player-cell {
+    gap: 6px;
+  }
+  .rank-row .avatar {
+    width: 27px;
+    height: 27px;
+    border-radius: 7px;
+  }
+  .rank-row .country img {
+    width: 16px;
+    height: 12px;
+  }
+  .pager {
+    gap: 13px;
+    font-size: 0.82rem;
+  }
+  .pager .btn {
+    padding: 0 12px;
+  }
+  .match-head {
+    gap: 11px 5px;
+    padding: 14px;
+  }
+  .match-head:has(.vs-search) {
+    grid-template-columns: 1fr auto;
+  }
+  .match-head > .vs-search {
+    grid-column: 1/-1;
+  }
+  .match-head .matches {
+    width: 100%;
+    min-width: 0;
+  }
+  .compare-id {
+    gap: 8px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .match-head:has(.vs-search) .compare-id {
+    flex-direction: row;
+    align-items: center;
+  }
+  .compare-id strong {
+    font-size: 0.94rem;
+  }
+  .opponent .compare-id {
+    align-items: flex-end;
+    text-align: right;
+  }
+  .opponent > .icon {
+    align-self: start;
+  }
+  .compare-id > span > span {
+    font-size: 0.77rem;
+  }
+  .match-head > .lucide {
+    width: 17px;
+  }
+  .quick-players button {
+    flex-basis: 100%;
+  }
+  .quick-players {
+    gap: 7px;
+  }
+  .versus {
+    font-size: 0.82rem;
+    padding: 14px 0;
+    gap: 6px;
+    grid-template-columns: 1fr 1.6fr 1fr;
+  }
+  .versus strong {
+    font-size: 0.88rem;
+  }
+  .versus span svg {
+    display: none;
+  }
+  .favorite-player .player-cell {
+    gap: 7px;
+  }
+  .favorite-player .player-cell > span:last-child {
+    font-size: 0.75rem;
+  }
+  .favorite-player {
+    gap: 5px;
+  }
+  .failure {
+    min-height: 340px;
+  }
+  .failure h1 {
+    font-size: 1.31rem;
+  }
+}
+@media (max-width: 400px) {
+  .settings .actions .btn {
+    flex-grow: 1;
+  }
+  .score-summary span:last-child {
+    font-size: 0.77rem;
+  }
+  .dialog-content {
+    padding-inline: 12px;
+  }
+  .map-chart .quick-values > span,
+  .calc .quick-values > span {
+    font-size: 0.738rem;
+  }
+  .map-chart .quick-values,
+  .calc .quick-values {
+    gap: 5px;
+  }
+  .quick-values strong {
+    font-size: 0.93rem;
+  }
+  .play-detail .score-summary {
+    gap: 4px;
+    padding: 10px 7px;
+  }
+  .ranking-table.by-score .player-cell .country {
+    display: none;
+  }
+  .skill-table button span:nth-child(4) {
+    font-size: 0.765rem;
+  }
+  .map-info > .cover {
+    width: 42px;
+  }
+  .map-info {
+    grid-template-columns: 42px minmax(0, 1fr) auto;
+  }
+}
+.chart-label-short {
+  display: none;
+}
+.trend-panel {
+  container-type: inline-size;
+}
+@container (max-width:375px) {
+  .chart-select h2 .chart-label,
+  .chart-select h2 svg:first-child {
+    display: none;
+  }
+  .chart-select h2 .chart-label-short {
+    display: block;
+  }
+  .trend-panel .chart-select h2 {
+    gap: 5px;
+  }
+}
+@container (max-width:305px) {
+  .trend-panel .section-head {
+    flex-wrap: wrap;
+  }
+}
+.user-meta .country {
+  flex-shrink: 1;
+}
+.user-meta .country span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.user-meta > span:last-child:not(.country),
+.user-meta i,
+.user-meta .country img {
+  flex-shrink: 0;
+}
+.user-meta > span:last-child:not(.country) {
+  white-space: nowrap;
+}
+@media (max-width: 540px) {
+  .user-meta .country {
+    max-width: calc(100vw - 287px);
+  }
+}
+@media (max-width: 400px) {
+  .user-meta .country {
+    max-width: calc(100vw - 251px);
+  }
+}
+@media (max-width: 355px) {
+  .user-meta .country {
+    max-width: calc(100vw - 197px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
