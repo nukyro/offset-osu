@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 90" role="img" aria-labelledby="title">
+  <title id="title">offset!</title>
+  <rect x="1" y="1" width="308" height="88" rx="23" fill="#0b0b0d" stroke="#333337" stroke-width="2"/>
+  <g fill="#fafafa" fill-rule="evenodd">
+    <g transform="translate(19 20) scale(1.15) translate(24 22) skewX(-12) translate(-24 -22)">
+      <path d="M24 2a20 20 0 1 1 0 40 20 20 0 1 1 0-40Zm0 7a13 13 0 1 0 0 26 13 13 0 1 0 0-26Z"/>
+      <path d="M.5 35 34 14l-13 14ZM47.5 9 14 30l13-14Z" fill-rule="nonzero" stroke="#0b0b0d" stroke-width="3.5" paint-order="stroke"/>
+    </g>
+    <g transform="translate(94 23) skewX(-12)">
+      <path d="M18 11C6 11 0 17 0 27S6 43 18 43s18-6 18-16S30 11 18 11Zm0 9c5 0 7 2 7 7s-2 7-7 7-7-2-7-7 2-7 7-7Z"/>
+      <path id="f" d="M40 42V21h-5v-9h5C40 5 44 1 53 1h9v8h-7q-4 0-4 3h9v9h-9v21Z"/>
+      <path d="M65 42V21h-5v-9h5C65 5 69 1 78 1h9v8h-7q-4 0-4 3h9v9h-9v21Z"/>
+      <path d="M118 21h-11c-1-2-3-2-6-2s-5 0-5 2c0 4 23-1 23 11 0 8-7 11-17 11-12 0-18-4-18-11h11c0 2 3 3 7 3s6-1 6-2c0-4-23 1-23-11 0-8 7-11 17-11s16 3 16 10Z"/>
+      <path d="M155 30h-24q1 5 8 5 4 0 6-2h10q-3 10-17 10-18 0-18-16 0-16 18-16 19 0 17 19Zm-24-6h14q-1-5-7-5t-7 5Z"/>
+      <path d="M161 4h11v8h10v9h-10v8q0 4 5 4h5v9h-9q-12 0-12-12v-9h-5v-9h5Z"/>
+      <path d="M186 3h13l-2 26h-10Zm0 30h12v9h-12Z"/>
+    </g>
+  </g>
+</svg>
